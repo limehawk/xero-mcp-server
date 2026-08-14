@@ -22,8 +22,8 @@ async def main():
     async with MCPServerStdio(
         name="Xero",
         params={
-            "command": "npx",
-            "args": ["-y", "@xeroapi/xero-mcp-server@latest"],
+            "command": "bun",
+            "args": ["x", "-y", "@xeroapi/xero-mcp-server@latest"],
             "env": {
                 "XERO_CLIENT_ID": os.environ['XERO_CLIENT_ID'],
                 "XERO_CLIENT_SECRET": os.environ['XERO_CLIENT_SECRET']
@@ -36,8 +36,8 @@ async def main():
             await run(server)
 
 if __name__ == "__main__":
-    # Let's make sure the user has npx installed
-    if not shutil.which("npx"):
-        raise RuntimeError("npx is not installed. Please install it with `npm install -g npx`.")
+    # Let's make sure the user has bun installed
+    if not shutil.which("bun"):
+        raise RuntimeError("bun is not installed. Install from https://bun.sh")
 
     asyncio.run(main())

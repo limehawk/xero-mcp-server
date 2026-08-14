@@ -57,7 +57,7 @@ To add the MCP server to Claude go to Settings > Developer > Edit config and add
 {
   "mcpServers": {
     "xero": {
-      "command": "npx",
+      "command": "bun x",
       "args": ["-y", "@xeroapi/xero-mcp-server@latest"],
       "env": {
         "XERO_CLIENT_ID": "your_client_id_here",
@@ -68,7 +68,7 @@ To add the MCP server to Claude go to Settings > Developer > Edit config and add
 }
 ```
 
-NOTE: If you are using [Node Version Manager](https://github.com/nvm-sh/nvm) `"command": "npx"` section change it to be the full path to the executable, ie: `your_home_directory/.nvm/versions/node/v22.14.0/bin/npx` on Mac / Linux or `"your_home_directory\\.nvm\\versions\\node\\v22.14.0\\bin\\npx"` on Windows
+NOTE: If you are using [Node Version Manager](https://github.com/nvm-sh/nvm) `"command": "bun x"` section change it to be the full path to the executable, ie: `your_home_directory/.nvm/versions/node/v22.14.0/bin/bun x` on Mac / Linux or `"your_home_directory\\.nvm\\versions\\node\\v22.14.0\\bin\\bun x"` on Windows
 
 #### 2. Bearer Token
 
@@ -79,7 +79,7 @@ In this case, use the following configuration:
 {
   "mcpServers": {
     "xero": {
-      "command": "npx",
+      "command": "bun x",
       "args": ["-y", "@xeroapi/xero-mcp-server@latest"],
       "env": {
         "XERO_CLIENT_BEARER_TOKEN": "your_bearer_token"
@@ -183,7 +183,7 @@ For detailed API documentation, please refer to the [MCP Protocol Specification]
 
 ```bash
 # Using npm
-npm install
+bun install
 
 # Using pnpm
 pnpm install
@@ -193,7 +193,7 @@ pnpm install
 
 ```bash
 # Using npm
-npm run build
+bun run build
 
 # Using pnpm
 pnpm build
